@@ -1,0 +1,6 @@
+node_modules/
+.vite/
+output/*.mp4
+output/*.webm
+*.log
+.DS_Store

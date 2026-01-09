@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  motion-canvas:
+    build: .
+    container_name: motion-canvas-dev
+    ports:
+      - "9000:9000"
+    volumes:
+      # Mount source for hot reload
+      - ./src:/app/src
+      # Mount output for rendered videos
+      - ./output:/app/output
+      # Mount config files
+      - ./vite.config.ts:/app/vite.config.ts
+      - ./tsconfig.json:/app/tsconfig.json
+    environment:
+      - NODE_ENV=development
+    command: npm run dev -- --host 0.0.0.0
+
+  # Optional: One-off render service
+  render:
+    build: .
+    container_name: motion-canvas-render
+    volumes:
+      - ./src:/app/src
+      - ./output:/app/output
+      - ./vite.config.ts:/app/vite.config.ts
+      - ./tsconfig.json:/app/tsconfig.json
+    profiles:
+      - render
+    command: echo "Use the editor UI at http://localhost:9000 to render videos"
