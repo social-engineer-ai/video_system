@@ -1,0 +1,376 @@
+# Quote Library for Educational Videos
+# Organized by topic and theme
+# Each quote should ground the technical content in deeper wisdom
+
+---
+
+# STATISTICS & MEASUREMENT
+
+variance:
+  primary:
+    text: "It is not the average that kills you, it is the variation."
+    attribution: "Data wisdom"
+    connection: "Averages hide danger; spread reveals it"
+  alternatives:
+    - text: "The only certainty is uncertainty."
+      attribution: "Pliny the Elder"
+    - text: "Stability is not immobility."
+      attribution: "Klemens von Metternich"
+
+standard_deviation:
+  primary:
+    text: "Normal is an illusion. What is normal for the spider is chaos for the fly."
+    attribution: "Charles Addams"
+    connection: "Context determines what 'typical' means"
+
+mean_median_mode:
+  primary:
+    text: "There are three kinds of lies: lies, damned lies, and statistics."
+    attribution: "Mark Twain"
+    connection: "Averages can mislead without context"
+  alternatives:
+    - text: "The average human has one breast and one testicle."
+      attribution: "Des McHale"
+      connection: "Averages can be meaningless"
+
+distributions:
+  primary:
+    text: "The bell curve is a beautiful lie we tell ourselves."
+    attribution: "Nassim Taleb (paraphrased)"
+    connection: "Reality often defies our neat assumptions"
+
+probability:
+  primary:
+    text: "The most important questions of life are, for the most part, really only problems of probability."
+    attribution: "Pierre-Simon Laplace"
+    connection: "Uncertainty is fundamental"
+
+sampling:
+  primary:
+    text: "You can't taste the whole soup, but one spoonful tells you enough."
+    attribution: "Folk wisdom"
+    connection: "Sampling intuition"
+  alternatives:
+    - text: "A drop of water holds the secret of all the oceans."
+      attribution: "Kahlil Gibran"
+
+hypothesis_testing:
+  primary:
+    text: "The first principle is that you must not fool yourself — and you are the easiest person to fool."
+    attribution: "Richard Feynman"
+    connection: "Rigor guards against self-deception"
+
+confidence_intervals:
+  primary:
+    text: "Doubt is not a pleasant condition, but certainty is absurd."
+    attribution: "Voltaire"
+    connection: "Embrace uncertainty, quantify it"
+
+---
+
+# MACHINE LEARNING
+
+overfitting:
+  primary:
+    text: "The map is not the territory."
+    attribution: "Alfred Korzybski"
+    connection: "Models are representations, not reality"
+  alternatives:
+    - text: "All models are wrong, but some are useful."
+      attribution: "George Box"
+
+underfitting:
+  primary:
+    text: "Everything should be made as simple as possible, but not simpler."
+    attribution: "Albert Einstein"
+    connection: "Oversimplification loses the signal"
+
+bias_variance_tradeoff:
+  primary:
+    text: "Between two evils, I always pick the one I never tried before."
+    attribution: "Mae West"
+    connection: "The tradeoff requires choice"
+  alternatives:
+    - text: "Everything should be made as simple as possible, but not simpler."
+      attribution: "Albert Einstein"
+
+cross_validation:
+  primary:
+    text: "Trust, but verify."
+    attribution: "Russian proverb"
+    connection: "Don't believe your model blindly"
+
+regularization:
+  primary:
+    text: "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."
+    attribution: "Antoine de Saint-Exupéry"
+    connection: "Simplicity through constraint"
+
+feature_engineering:
+  primary:
+    text: "The question you ask determines the answer you get."
+    attribution: "Unknown"
+    connection: "What you measure shapes what you find"
+  alternatives:
+    - text: "If I had an hour to solve a problem, I'd spend 55 minutes thinking about the problem and 5 minutes thinking about solutions."
+      attribution: "Albert Einstein"
+
+decision_trees:
+  primary:
+    text: "All models are wrong, but some are useful."
+    attribution: "George Box"
+    connection: "Pragmatism over perfection"
+
+ensemble_methods:
+  primary:
+    text: "In the multitude of counselors there is safety."
+    attribution: "Proverbs 11:14"
+    connection: "Wisdom of crowds"
+  alternatives:
+    - text: "None of us is as smart as all of us."
+      attribution: "Ken Blanchard"
+
+gradient_descent:
+  primary:
+    text: "A journey of a thousand miles begins with a single step."
+    attribution: "Lao Tzu"
+    connection: "Iterative progress"
+
+neural_networks:
+  primary:
+    text: "The brain is wider than the sky."
+    attribution: "Emily Dickinson"
+    connection: "Inspired by but not identical to biology"
+
+clustering:
+  primary:
+    text: "Tell me who your friends are and I'll tell you who you are."
+    attribution: "Proverb"
+    connection: "Identity through proximity"
+
+dimensionality_reduction:
+  primary:
+    text: "Simplicity is the ultimate sophistication."
+    attribution: "Leonardo da Vinci"
+    connection: "Reducing without losing essence"
+
+---
+
+# DATA QUALITY & PREPARATION
+
+missing_data:
+  primary:
+    text: "Absence of evidence is not evidence of absence."
+    attribution: "Carl Sagan"
+    connection: "What's not there tells a story"
+
+outliers:
+  primary:
+    text: "The exception proves the rule — by testing it."
+    attribution: "Legal maxim"
+    connection: "Outliers reveal boundaries"
+  alternatives:
+    - text: "In a room full of blind men, the one-eyed man is king — or an outlier."
+      attribution: "Adapted proverb"
+
+data_cleaning:
+  primary:
+    text: "Garbage in, garbage out."
+    attribution: "Computing wisdom"
+    connection: "Quality of input determines quality of output"
+
+normalization:
+  primary:
+    text: "Comparison is the thief of joy — unless you compare fairly."
+    attribution: "Adapted from Theodore Roosevelt"
+    connection: "Fair comparison requires common ground"
+
+---
+
+# CAUSATION & CORRELATION
+
+correlation_vs_causation:
+  primary:
+    text: "The rooster crows and the sun rises, but the rooster does not cause the sunrise."
+    attribution: "Folk wisdom"
+    connection: "Sequence is not causation"
+  alternatives:
+    - text: "After this, therefore because of this — the oldest fallacy."
+      attribution: "Logical wisdom"
+
+ab_testing:
+  primary:
+    text: "In God we trust. All others must bring data."
+    attribution: "W. Edwards Deming"
+    connection: "Evidence over opinion"
+
+counterfactuals:
+  primary:
+    text: "The road not taken makes all the difference."
+    attribution: "Robert Frost (adapted)"
+    connection: "What didn't happen matters"
+
+---
+
+# REGRESSION & PREDICTION
+
+regression:
+  primary:
+    text: "To understand is to perceive patterns."
+    attribution: "Isaiah Berlin"
+    connection: "Finding signal in noise"
+
+prediction:
+  primary:
+    text: "Prediction is very difficult, especially about the future."
+    attribution: "Niels Bohr"
+    connection: "Humility in forecasting"
+
+time_series:
+  primary:
+    text: "Those who cannot remember the past are condemned to repeat it."
+    attribution: "George Santayana"
+    connection: "History informs prediction"
+
+forecasting:
+  primary:
+    text: "The best way to predict the future is to create it."
+    attribution: "Peter Drucker"
+    connection: "Prediction enables action"
+
+---
+
+# DECISION MAKING
+
+loss_functions:
+  primary:
+    text: "What you measure is what you optimize for."
+    attribution: "Data wisdom"
+    connection: "Choose your metrics carefully"
+
+optimization:
+  primary:
+    text: "The perfect is the enemy of the good."
+    attribution: "Voltaire"
+    connection: "Satisficing over maximizing"
+
+decision_boundaries:
+  primary:
+    text: "The line between order and disorder lies in logistics."
+    attribution: "Sun Tzu (paraphrased)"
+    connection: "Boundaries define categories"
+
+cost_benefit:
+  primary:
+    text: "Price is what you pay. Value is what you get."
+    attribution: "Warren Buffett"
+    connection: "Beyond surface metrics"
+
+---
+
+# ETHICS & RESPONSIBILITY
+
+bias_in_data:
+  primary:
+    text: "We don't see things as they are, we see them as we are."
+    attribution: "Anaïs Nin"
+    connection: "Data reflects its creators"
+
+fairness:
+  primary:
+    text: "Injustice anywhere is a threat to justice everywhere."
+    attribution: "Martin Luther King Jr."
+    connection: "Algorithmic fairness matters"
+
+privacy:
+  primary:
+    text: "If you have nothing to hide, you have nothing to fear — said no one who understood power."
+    attribution: "Adapted wisdom"
+    connection: "Privacy is a right, not a privilege"
+
+interpretability:
+  primary:
+    text: "Any sufficiently advanced technology is indistinguishable from magic."
+    attribution: "Arthur C. Clarke"
+    connection: "But magic shouldn't make decisions"
+
+---
+
+# GENERAL WISDOM (Universal applicability)
+
+learning:
+  - text: "I know that I know nothing."
+    attribution: "Socrates"
+    connection: "Intellectual humility"
+  - text: "The only true wisdom is knowing you know nothing."
+    attribution: "Socrates"
+  - text: "In the beginner's mind there are many possibilities; in the expert's mind there are few."
+    attribution: "Shunryu Suzuki"
+
+complexity:
+  - text: "Out of clutter, find simplicity."
+    attribution: "Albert Einstein"
+  - text: "Simplicity is the ultimate sophistication."
+    attribution: "Leonardo da Vinci"
+  - text: "Any intelligent fool can make things bigger and more complex. It takes a touch of genius — and a lot of courage — to move in the opposite direction."
+    attribution: "E.F. Schumacher"
+
+measurement:
+  - text: "Not everything that counts can be counted, and not everything that can be counted counts."
+    attribution: "Attributed to Albert Einstein"
+  - text: "What gets measured gets managed."
+    attribution: "Peter Drucker"
+  - text: "Measure what matters, but remember that not all that matters can be measured."
+    attribution: "Adapted wisdom"
+
+perception:
+  - text: "There are no facts, only interpretations."
+    attribution: "Friedrich Nietzsche"
+  - text: "The eye sees only what the mind is prepared to comprehend."
+    attribution: "Henri Bergson"
+  - text: "Reality is merely an illusion, albeit a very persistent one."
+    attribution: "Albert Einstein"
+
+error:
+  - text: "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better."
+    attribution: "Samuel Beckett"
+  - text: "Experience is simply the name we give our mistakes."
+    attribution: "Oscar Wilde"
+  - text: "The greatest mistake is to be afraid of making one."
+    attribution: "Elbert Hubbard"
+
+action:
+  - text: "Vision without action is a daydream. Action without vision is a nightmare."
+    attribution: "Japanese proverb"
+  - text: "In any moment of decision, the best thing you can do is the right thing. The worst thing you can do is nothing."
+    attribution: "Theodore Roosevelt"
+  - text: "The best time to plant a tree was 20 years ago. The second best time is now."
+    attribution: "Chinese proverb"
+
+systems:
+  - text: "The whole is greater than the sum of its parts."
+    attribution: "Aristotle"
+  - text: "You can't understand a system until you try to change it."
+    attribution: "Kurt Lewin"
+  - text: "Today's problems come from yesterday's solutions."
+    attribution: "Peter Senge"
+
+---
+
+# SELECTION GUIDELINES FOR AI
+
+# When selecting a quote:
+# 1. Match the quote's theme to the video's core concept
+# 2. Prefer the primary quote unless an alternative fits better
+# 3. For common topics, rotate through alternatives across videos
+# 4. Eastern wisdom for balance/harmony concepts
+# 5. Scientific sources for methodological topics
+# 6. Philosophy for foundational/existential concepts
+# 7. Business wisdom for decision-making topics
+# 8. Avoid motivational poster energy
+# 9. The quote should make the viewer think, not just nod
+
+# Quote placement:
+# - Default: Cold open (before topic title)
+# - Alternative: Closing reflection (after content)
+# - Special: Bookends (same quote opens and closes, meaning transforms)

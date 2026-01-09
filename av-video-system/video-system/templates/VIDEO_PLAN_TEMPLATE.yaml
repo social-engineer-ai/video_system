@@ -1,0 +1,207 @@
+# Video Plan Template
+# Fill this template for each video
+# AI can generate this from raw ideas + style guide
+
+---
+
+# METADATA
+video:
+  title: ""                    # Clear, searchable title
+  topic_id: ""                 # Unique identifier for the topic
+  category: ""                 # concept | math_intuition | tool_demo | case_study | meme_explainer
+  duration_target: ""          # e.g., "3-4 minutes"
+  difficulty: ""               # foundational | intermediate | advanced
+  prerequisites: []            # List of topic_ids viewer should know
+
+# THE PHILOSOPHICAL ANCHOR
+quote:
+  text: ""                     # The quote itself
+  attribution: ""              # Who said it
+  placement: "cold_open"       # cold_open | closing | bookends
+  connection: ""               # How quote connects to topic
+  closing_addition: ""         # For bookends: additional text at close
+
+# JARGON BUSTING
+jargon:
+  target_term: ""              # The intimidating term we're teaching
+  plain_container: ""          # What we call it before reveal
+  reveal_moment: ""            # Scene where jargon is revealed
+  punchline: ""                # "That's it. That's all [term] is."
+
+# LINKEDIN VS REAL LIFE
+linkedin_vs_real_life:
+  linkedin: ""                 # Impressive-sounding version
+  real_life: ""                # What it actually means
+
+# THE WHY CHAIN
+why_chain:
+  - step: "We care about..."
+    content: ""
+  - step: "Because we need to..."
+    content: ""
+  - step: "But the problem is..."
+    content: ""
+  - step: "So we need to..."
+    content: ""
+  - step: "And that's where [concept] comes in"
+    content: ""
+
+# SOCRATIC QUESTION CASCADE
+question_cascade:
+  - question: ""
+    intended_thought: ""       # What viewer should think
+  - question: ""
+    intended_thought: ""
+  - question: ""
+    intended_thought: ""
+  - insight: ""                # The 💡 moment
+
+# STAKEHOLDER PERSPECTIVES (if applicable)
+stakeholder_perspectives:
+  data_point: ""               # The same data everyone sees
+  analyst_sees: ""
+  manager_sees: ""
+  executive_sees: ""
+  insight: ""                  # What this reveals
+
+# PSYCHOLOGY / LIFE PARALLEL (if applicable)
+life_parallel:
+  data_concept: ""
+  life_equivalent: ""
+  connecting_insight: ""
+
+# NARRATION SCRIPT
+# Full script with timing markers
+# Use [PAUSE] for deliberate silence
+# Use [BEAT] for short pause
+narration_script: |
+  [0:00] 
+  
+  [PAUSE]
+  
+  ...
+
+# SCENE BREAKDOWN
+scenes:
+  - scene_id: 1
+    timestamp: ""              # e.g., "0:00-0:05"
+    type: ""                   # quote | title | question | explanation | linkedin_vs_real_life | 
+                               # container_reveal | stakeholder | data_viz | why_chain | life_parallel | closing
+    
+    narration: ""              # What's being said
+    
+    layout: ""                 # quote_centered | title_centered | question_centered | two_column |
+                               # why_chain_vertical | data_viz_focus | minimal_text
+    
+    visuals:
+      - element: ""            # text | sketch_box | sketch_arrow | sketch_circle | dots | line | chart
+        content: ""            # The actual content
+        position: ""           # center | left | right | top | bottom | or {x: 960, y: 540}
+        style: ""              # large | medium | small | faded | handwritten | serif | mono
+    
+    animation:
+      - action: ""             # fade_in | fade_out | draw | transform | slide_up | slide_down | pause
+        target: ""             # Which element
+        duration: ""           # In seconds
+        delay: ""              # Optional delay before start
+    
+    notes: ""                  # Any special instructions
+
+  # Add more scenes as needed...
+
+# AUDIO MARKERS
+# For ElevenLabs sync
+audio_markers:
+  - timestamp: "0:00"
+    cue: "scene_1_start"
+  # Add markers for each scene transition
+
+# VISUAL ASSETS NEEDED
+assets_needed:
+  - type: ""                   # sketch_box | sketch_arrow | chart | external_image
+    description: ""
+    source: ""                 # design_system | generate | external
+
+# QUALITY NOTES
+quality_notes:
+  key_moments_to_check:
+    - timestamp: ""
+      check: ""
+  potential_issues: []
+  accessibility: ""            # Any accessibility considerations
+
+---
+
+# EXAMPLE LAYOUTS
+
+# quote_centered:
+#   Quote text in center, attribution below right
+#   Generous whitespace
+#   Subtle underline optional
+
+# title_centered:
+#   Topic title large, centered
+#   Optional subtitle below in faded text
+
+# question_centered:
+#   Single question, full screen
+#   Let it breathe
+
+# two_column:
+#   Left and right content
+#   Used for LinkedIn vs Real Life, comparisons
+
+# why_chain_vertical:
+#   Boxes connected by arrows, flowing down
+#   Each step reveals sequentially
+
+# data_viz_focus:
+#   Chart or data visualization centered
+#   Labels minimal, integrated
+
+# minimal_text:
+#   Just a few words
+#   Maximum whitespace
+
+---
+
+# ANIMATION PRESETS
+
+# fade_in:
+#   duration: 0.6s (default)
+#   Slow, deliberate appearance
+
+# fade_out:
+#   duration: 0.4s (default)
+#   Clean exit
+
+# draw:
+#   For sketch elements
+#   Line draws itself
+
+# transform:
+#   For container reveal
+#   Text morphs from plain to jargon
+
+# slide_up:
+#   Element rises into position
+#   duration: 0.5s (default)
+
+# pause:
+#   Hold current state
+#   Let content land
+
+---
+
+# TIMING GUIDELINES
+
+# Quote: 3-4 seconds (let it land)
+# Title: 2-3 seconds
+# Question: 2-3 seconds per question
+# Explanation: Match narration pace
+# Reveal: 1.5-2 seconds for transformation
+# Transitions: 0.3-0.5 seconds
+
+# Total video: Aim for 3-5 minutes for concepts
+# Shorter (1-2 min) for quick explainers
+# Longer (5-8 min) for complex topics with examples

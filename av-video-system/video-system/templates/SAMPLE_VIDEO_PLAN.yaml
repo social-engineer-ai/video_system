@@ -1,0 +1,559 @@
+# Sample Video Plan: Variance
+# This is a complete example following the template
+
+---
+
+# METADATA
+video:
+  title: "Variance: How Spread Out Is Your Data?"
+  topic_id: "stats_101_variance"
+  category: "concept"
+  duration_target: "3-4 minutes"
+  difficulty: "foundational"
+  prerequisites: []
+
+# THE PHILOSOPHICAL ANCHOR
+quote:
+  text: "It is not the average that kills you, it is the variation."
+  attribution: "Data wisdom"
+  placement: "cold_open"
+  connection: "Averages hide danger; variance reveals instability"
+
+# JARGON BUSTING
+jargon:
+  target_term: "Variance"
+  plain_container: "the spread"
+  reveal_moment: "scene_8"
+  punchline: "That's it. That's all variance is."
+
+# LINKEDIN VS REAL LIFE
+linkedin_vs_real_life:
+  linkedin: "Implementing robust variance estimation frameworks to quantify distributional dispersion"
+  real_life: "Checking if your numbers are all over the place"
+
+# THE WHY CHAIN
+why_chain:
+  - step: "We care about..."
+    content: "making good predictions"
+  - step: "Because we need to..."
+    content: "make business decisions based on them"
+  - step: "But the problem is..."
+    content: "predictions assume some stability in the data"
+  - step: "So we need to..."
+    content: "measure how stable (or unstable) our data is"
+  - step: "And that's where [concept] comes in"
+    content: "Variance tells us exactly how spread out our data is"
+
+# SOCRATIC QUESTION CASCADE
+question_cascade:
+  - question: "Why do predictions fail?"
+    intended_thought: "Hmm, lots of reasons... but what's fundamental?"
+  - question: "If two datasets have the same average, are they the same?"
+    intended_thought: "Wait, no... they could be very different"
+  - question: "What's different about them?"
+    intended_thought: "How spread out they are!"
+  - question: "How would you measure that spread?"
+    intended_thought: "Distance from the middle... somehow averaged?"
+  - insight: "That measurement is variance."
+
+# STAKEHOLDER PERSPECTIVES
+stakeholder_perspectives:
+  data_point: "High variance in monthly sales"
+  analyst_sees: "Interesting seasonal pattern to investigate"
+  manager_sees: "Forecasting nightmare, hard to plan inventory"
+  executive_sees: "Business model risk, revenue unpredictability"
+  insight: "Same number, different concerns, different actions"
+
+# PSYCHOLOGY / LIFE PARALLEL
+life_parallel:
+  data_concept: "High variance = unpredictable, hard to plan around"
+  life_equivalent: "A friend who's sometimes 2 hours early, sometimes 3 hours late. Same average lateness as someone consistently 10 minutes late. Totally different experience."
+  connecting_insight: "Variance isn't just a number. It's about predictability. In data. In people. In life."
+
+# NARRATION SCRIPT
+narration_script: |
+  [0:00] "It is not the average that kills you, it is the variation."
+  
+  [PAUSE - 2 seconds]
+  
+  [0:05] Variance.
+  
+  [BEAT]
+  
+  [0:08] Why do predictions fail?
+  
+  [PAUSE - 1.5 seconds]
+  
+  [0:12] Imagine you're forecasting next month's sales.
+  
+  [0:15] Dataset A: Every month, almost exactly 100 units. 
+  Dataset B: Some months 20, some months 180.
+  
+  [0:22] Same average. Totally different story.
+  
+  [BEAT]
+  
+  [0:26] If you used that average to predict next month...
+  Dataset A? You'd be fine.
+  Dataset B? You'd be way off. Every time.
+  
+  [0:35] So what's different?
+  
+  [PAUSE - 1 second]
+  
+  [0:38] The spread.
+  
+  [0:40] Let's forget the jargon for a moment. 
+  We just want to know: how far are things from the middle?
+  
+  [0:47] Take each data point.
+  Measure how far it is from the average.
+  Square it — because we don't care about direction, just distance.
+  Then average all those squared distances.
+  
+  [0:58] That's it. That's your "spread measurement."
+  
+  [BEAT]
+  
+  [1:02] Oh, by the way? That thing we just calculated?
+  Statisticians call it variance.
+  
+  [1:08] That's it. That's all variance is.
+  
+  [PAUSE]
+  
+  [1:12] LinkedIn version: "Implementing robust variance estimation frameworks."
+  Real life: "Checking if your numbers are all over the place."
+  
+  [1:20] This same principle shows up everywhere.
+  
+  [1:23] Think about two friends.
+  One is always exactly 10 minutes late. Consistent.
+  The other is sometimes 2 hours early, sometimes 3 hours late.
+  
+  [1:32] Same average lateness. Completely different experience.
+  High variance friend? Unplannable.
+  
+  [1:40] Variance isn't just a number. 
+  It's about predictability.
+  In data. In people. In life.
+  
+  [1:48] So next time someone throws "variance" at you...
+  Just hear: "how spread out is it?"
+  
+  [PAUSE]
+  
+  [1:55] That's the whole thing.
+
+# SCENE BREAKDOWN
+scenes:
+  - scene_id: 1
+    timestamp: "0:00-0:05"
+    type: "quote"
+    narration: "It is not the average that kills you, it is the variation."
+    layout: "quote_centered"
+    visuals:
+      - element: "text"
+        content: "It is not the average that kills you,\nit is the variation."
+        position: "center"
+        style: "serif large"
+      - element: "text"
+        content: "— Data wisdom"
+        position: {x: 1400, y: 620}
+        style: "faded small"
+    animation:
+      - action: "fade_in"
+        target: "quote"
+        duration: 0.8
+      - action: "pause"
+        duration: 3
+      - action: "fade_out"
+        target: "all"
+        duration: 0.5
+    notes: "Let the quote land. No rush."
+
+  - scene_id: 2
+    timestamp: "0:05-0:08"
+    type: "title"
+    narration: "Variance."
+    layout: "title_centered"
+    visuals:
+      - element: "text"
+        content: "Variance"
+        position: "center"
+        style: "serif huge"
+    animation:
+      - action: "fade_in"
+        target: "title"
+        duration: 0.6
+      - action: "pause"
+        duration: 2
+    notes: "Simple. Just the word."
+
+  - scene_id: 3
+    timestamp: "0:08-0:12"
+    type: "question"
+    narration: "Why do predictions fail?"
+    layout: "question_centered"
+    visuals:
+      - element: "text"
+        content: "Why do predictions fail?"
+        position: "center"
+        style: "serif large"
+    animation:
+      - action: "fade_in"
+        target: "question"
+        duration: 0.6
+      - action: "pause"
+        duration: 2.5
+    notes: "First Socratic question. Let it sit."
+
+  - scene_id: 4
+    timestamp: "0:12-0:26"
+    type: "data_viz"
+    narration: "Imagine you're forecasting... Same average. Totally different story."
+    layout: "two_column"
+    visuals:
+      - element: "text"
+        content: "Dataset A"
+        position: {x: 480, y: 200}
+        style: "medium"
+      - element: "dots"
+        content: "clustered_dots_A"
+        position: {x: 480, y: 450}
+        style: "tight_cluster"
+      - element: "text"
+        content: "Dataset B"
+        position: {x: 1440, y: 200}
+        style: "medium"
+      - element: "dots"
+        content: "scattered_dots_B"
+        position: {x: 1440, y: 450}
+        style: "wide_scatter"
+      - element: "line"
+        content: "baseline"
+        position: {x: 960, y: 700}
+        style: "sketch_line"
+      - element: "text"
+        content: "same average: 100"
+        position: {x: 960, y: 800}
+        style: "faded small"
+    animation:
+      - action: "fade_in"
+        target: "Dataset A label"
+        duration: 0.4
+      - action: "draw"
+        target: "clustered_dots_A"
+        duration: 1.0
+        delay: 0.3
+      - action: "fade_in"
+        target: "Dataset B label"
+        duration: 0.4
+        delay: 1.5
+      - action: "draw"
+        target: "scattered_dots_B"
+        duration: 1.2
+        delay: 1.8
+      - action: "fade_in"
+        target: "same average"
+        duration: 0.4
+        delay: 3.5
+    notes: "Visual contrast is the point. A is tight, B is scattered."
+
+  - scene_id: 5
+    timestamp: "0:26-0:38"
+    type: "explanation"
+    narration: "If you used that average to predict... So what's different?"
+    layout: "minimal_text"
+    visuals:
+      - element: "text"
+        content: "Same average.\nDifferent predictability."
+        position: "center"
+        style: "medium"
+    animation:
+      - action: "fade_in"
+        target: "text"
+        duration: 0.5
+      - action: "pause"
+        duration: 4
+    notes: "Bridge to the core insight."
+
+  - scene_id: 6
+    timestamp: "0:38-0:47"
+    type: "explanation"
+    narration: "The spread. Let's forget the jargon..."
+    layout: "question_centered"
+    visuals:
+      - element: "text"
+        content: "the spread"
+        position: "center"
+        style: "serif large"
+      - element: "sketch_underline"
+        content: "underline"
+        position: {x: 960, y: 580}
+        style: "wobbly"
+    animation:
+      - action: "fade_in"
+        target: "text"
+        duration: 0.5
+      - action: "draw"
+        target: "underline"
+        duration: 0.4
+        delay: 0.5
+    notes: "Introducing the plain language container."
+
+  - scene_id: 7
+    timestamp: "0:47-1:02"
+    type: "explanation"
+    narration: "Take each data point. Measure how far... average all those squared distances."
+    layout: "data_viz_focus"
+    visuals:
+      - element: "dots"
+        content: "data_points"
+        position: "center"
+        style: "horizontal_line"
+      - element: "line"
+        content: "mean_marker"
+        position: {x: 960, y: 540}
+        style: "vertical_dashed"
+      - element: "sketch_arrow"
+        content: "distance_arrows"
+        position: "various"
+        style: "multiple_distances"
+      - element: "text"
+        content: "distance from average"
+        position: {x: 960, y: 750}
+        style: "faded small"
+    animation:
+      - action: "fade_in"
+        target: "data_points"
+        duration: 0.5
+      - action: "draw"
+        target: "mean_marker"
+        duration: 0.3
+        delay: 0.5
+      - action: "draw"
+        target: "distance_arrows"
+        duration: 1.5
+        delay: 1.0
+      - action: "fade_in"
+        target: "label"
+        duration: 0.4
+        delay: 2.5
+    notes: "Show the calculation visually. Arrows from each point to the mean."
+
+  - scene_id: 8
+    timestamp: "1:02-1:12"
+    type: "container_reveal"
+    narration: "Oh, by the way? That thing we just calculated? Statisticians call it variance."
+    layout: "title_centered"
+    visuals:
+      - element: "text"
+        content: "the spread"
+        position: "center"
+        style: "serif large"
+      - element: "text"
+        content: "Variance"
+        position: "center"
+        style: "serif large"
+      - element: "text"
+        content: "that's it"
+        position: {x: 960, y: 650}
+        style: "handwritten faded"
+    animation:
+      - action: "transform"
+        target: "the spread → Variance"
+        duration: 0.8
+      - action: "pause"
+        duration: 1.5
+      - action: "fade_in"
+        target: "that's it"
+        duration: 0.4
+        delay: 1.8
+    notes: "THE reveal moment. Satisfying transformation."
+
+  - scene_id: 9
+    timestamp: "1:12-1:20"
+    type: "linkedin_vs_real_life"
+    narration: "LinkedIn version... Real life..."
+    layout: "two_column"
+    visuals:
+      - element: "text"
+        content: "LinkedIn"
+        position: {x: 480, y: 300}
+        style: "small faded"
+      - element: "text"
+        content: "\"Implementing robust\nvariance estimation\nframeworks\""
+        position: {x: 480, y: 480}
+        style: "small"
+      - element: "text"
+        content: "Real Life"
+        position: {x: 1440, y: 300}
+        style: "small faded"
+      - element: "text"
+        content: "\"Checking if your numbers\nare all over the place\""
+        position: {x: 1440, y: 480}
+        style: "small"
+      - element: "line"
+        content: "divider"
+        position: {x: 960, y: 540}
+        style: "vertical_subtle"
+    animation:
+      - action: "fade_in"
+        target: "LinkedIn column"
+        duration: 0.4
+      - action: "fade_in"
+        target: "Real Life column"
+        duration: 0.4
+        delay: 1.5
+    notes: "Side by side contrast. Let the absurdity speak."
+
+  - scene_id: 10
+    timestamp: "1:20-1:40"
+    type: "life_parallel"
+    narration: "This same principle shows up everywhere... High variance friend? Unplannable."
+    layout: "two_column"
+    visuals:
+      - element: "text"
+        content: "Friend A"
+        position: {x: 480, y: 300}
+        style: "medium"
+      - element: "text"
+        content: "always 10 min late"
+        position: {x: 480, y: 400}
+        style: "small"
+      - element: "text"
+        content: "consistent"
+        position: {x: 480, y: 500}
+        style: "faded small"
+      - element: "text"
+        content: "Friend B"
+        position: {x: 1440, y: 300}
+        style: "medium"
+      - element: "text"
+        content: "2 hours early to\n3 hours late"
+        position: {x: 1440, y: 400}
+        style: "small"
+      - element: "text"
+        content: "chaotic"
+        position: {x: 1440, y: 500}
+        style: "faded small"
+      - element: "text"
+        content: "same average lateness"
+        position: {x: 960, y: 700}
+        style: "faded small"
+    animation:
+      - action: "fade_in"
+        target: "Friend A"
+        duration: 0.5
+      - action: "fade_in"
+        target: "Friend B"
+        duration: 0.5
+        delay: 2
+      - action: "fade_in"
+        target: "same average"
+        duration: 0.4
+        delay: 5
+    notes: "The life parallel makes it stick."
+
+  - scene_id: 11
+    timestamp: "1:40-1:48"
+    type: "closing"
+    narration: "Variance isn't just a number. It's about predictability."
+    layout: "minimal_text"
+    visuals:
+      - element: "text"
+        content: "Variance = Predictability"
+        position: "center"
+        style: "medium"
+      - element: "text"
+        content: "in data, in people, in life"
+        position: {x: 960, y: 620}
+        style: "faded small"
+    animation:
+      - action: "fade_in"
+        target: "main"
+        duration: 0.5
+      - action: "fade_in"
+        target: "subtitle"
+        duration: 0.4
+        delay: 1
+    notes: "Zoom out to the universal."
+
+  - scene_id: 12
+    timestamp: "1:48-1:55"
+    type: "closing"
+    narration: "So next time someone throws 'variance' at you... how spread out is it?"
+    layout: "title_centered"
+    visuals:
+      - element: "text"
+        content: "how spread out is it?"
+        position: "center"
+        style: "serif large"
+    animation:
+      - action: "fade_in"
+        target: "text"
+        duration: 0.6
+      - action: "pause"
+        duration: 3
+      - action: "fade_out"
+        target: "all"
+        duration: 0.8
+    notes: "Clean exit. The question lingers."
+
+# AUDIO MARKERS
+audio_markers:
+  - timestamp: "0:00"
+    cue: "quote_start"
+  - timestamp: "0:05"
+    cue: "title_start"
+  - timestamp: "0:08"
+    cue: "question_1"
+  - timestamp: "0:12"
+    cue: "dataset_comparison"
+  - timestamp: "0:38"
+    cue: "spread_intro"
+  - timestamp: "0:47"
+    cue: "calculation_visual"
+  - timestamp: "1:02"
+    cue: "reveal"
+  - timestamp: "1:12"
+    cue: "linkedin_vs_real"
+  - timestamp: "1:20"
+    cue: "life_parallel"
+  - timestamp: "1:40"
+    cue: "closing_insight"
+  - timestamp: "1:48"
+    cue: "final_question"
+
+# VISUAL ASSETS NEEDED
+assets_needed:
+  - type: "sketch_underline"
+    description: "Wobbly underline for 'the spread'"
+    source: "design_system"
+  - type: "dots_cluster"
+    description: "Tightly clustered dots for Dataset A"
+    source: "generate"
+  - type: "dots_scattered"
+    description: "Widely scattered dots for Dataset B"
+    source: "generate"
+  - type: "vertical_line_dashed"
+    description: "Dashed line for mean marker"
+    source: "design_system"
+  - type: "sketch_arrows"
+    description: "Hand-drawn arrows showing distances"
+    source: "design_system"
+
+# QUALITY NOTES
+quality_notes:
+  key_moments_to_check:
+    - timestamp: "0:47-1:02"
+      check: "Distance arrows should be visible and not overlapping"
+    - timestamp: "1:02"
+      check: "Transform animation should be smooth"
+    - timestamp: "1:12-1:20"
+      check: "Both columns should fit within safe zone"
+  potential_issues:
+    - "Dataset comparison dots might overlap labels if not positioned carefully"
+    - "LinkedIn text might be long — ensure it wraps properly"
+  accessibility: "High contrast text, no reliance on color alone for meaning"
